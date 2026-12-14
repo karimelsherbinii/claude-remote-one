@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Command Center app icon: a glowing orb with a terminal prompt">
+<defs>
+<radialGradient id="a-bg" cx="50%" cy="46%" r="70%">
+<stop offset="0" stop-color="#121722"></stop>
+<stop offset="1" stop-color="#07090D"></stop>
+</radialGradient>
+<radialGradient id="a-core" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#17142A" stop-opacity="1"></stop>
+<stop offset="0.55" stop-color="#17142A" stop-opacity="0.96"></stop>
+<stop offset="0.82" stop-color="#17142A" stop-opacity="0.35"></stop>
+<stop offset="1" stop-color="#17142A" stop-opacity="0"></stop>
+</radialGradient>
+<filter id="a-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"></feGaussianBlur></filter>
+<filter id="a-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="36"></feGaussianBlur></filter>
+<clipPath id="a-orb"><circle cx="512" cy="512" r="330"></circle></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#a-bg)"></rect>
+<circle cx="512" cy="512" r="338" fill="none" stroke="#5EE6D0" stroke-opacity="0.35" stroke-width="28" filter="url(#a-glow)"></circle>
+<g clip-path="url(#a-orb)">
+<rect x="150" y="150" width="724" height="724" fill="#17142A"></rect>
+<circle cx="350" cy="330" r="230" fill="#5EE6D0" filter="url(#a-blur)"></circle>
+<circle cx="720" cy="370" r="220" fill="#7C6CFF" filter="url(#a-blur)"></circle>
+<circle cx="360" cy="710" r="200" fill="#6FA8FF" filter="url(#a-blur)"></circle>
+<circle cx="680" cy="730" r="170" fill="#FF8A65" filter="url(#a-blur)"></circle>
+<circle cx="512" cy="512" r="330" fill="url(#a-core)"></circle>
+</g>
+<circle cx="512" cy="512" r="329" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="3"></circle>
+<path d="M404 428 L488 512 L404 596" fill="none" stroke="#E8ECF2" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M536 596 L628 596" fill="none" stroke="#5EE6D0" stroke-width="44" stroke-linecap="round"></path>
+</svg>

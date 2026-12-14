@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+# Local secrets and dev credentials
+.env
+.env.*
+*dev-defines*.json
+voice-samples/
+!.env.example
+
