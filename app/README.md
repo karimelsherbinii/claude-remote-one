@@ -1,6 +1,6 @@
-# Command Center app
+# Claude Remote One app
 
-Flutter app (iPhone, Android, macOS) for the Command Center hub: chat with the manager, voice calls, the projects board, and Claude sign-in from the phone. Setup is in the [main README](../README.md).
+Flutter app (iPhone, Android, macOS) for the Claude Remote One hub: chat with the manager, voice calls, the projects board, and Claude sign-in from the phone. Setup is in the [main README](../README.md).
 
 ```bash
 flutter pub get

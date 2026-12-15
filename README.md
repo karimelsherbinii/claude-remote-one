@@ -1,10 +1,10 @@
-# Command Center
+# Claude Remote One
 
 One manager for all your Claude Code sessions on a Mac. You talk to it by chat or by voice, from a phone app, the Mac app or WhatsApp; it reads every project's sessions, answers from facts (transcripts, git, GitHub), and sends your instructions to the right session or starts a new one.
 
 It was built for one person who runs many projects at once and speaks Egyptian Arabic, so the voice parts (recognition, speech, prompts) default to Egyptian Arabic. Text chat follows whatever language you write in.
 
-> **Important.** The hub drives the Claude Code CLI (`claude -p`, `claude --bg`) on **your own Claude account and subscription**, on your own Mac. It is not an Anthropic product and is not endorsed by Anthropic. You are responsible for using it within [Anthropic's terms](https://www.anthropic.com/legal) and your plan's usage limits. Read [SECURITY.md](SECURITY.md) before exposing it to the internet.
+> **Important.** The hub drives the Claude Code CLI (`claude -p`, `claude --bg`) on **your own Claude account and subscription**, on your own Mac. It is an independent project: not an Anthropic product, not affiliated with or endorsed by Anthropic. "Claude" is a trademark of Anthropic. You are responsible for using it within [Anthropic's terms](https://www.anthropic.com/legal) and your plan's usage limits. Read [SECURITY.md](SECURITY.md) before exposing it to the internet.
 
 ## How it works
 
@@ -38,7 +38,7 @@ It was built for one person who runs many projects at once and speaks Egyptian A
 ## Setup
 
 ```bash
-git clone <this repo> command-center && cd command-center/hub
+git clone https://github.com/karimelsherbinii/claude-remote-one.git && cd claude-remote-one/hub
 cp .env.example .env && chmod 600 .env     # set OWNER_NAME at least
 npm ci
 env -u ANTHROPIC_API_KEY npm start          # first start writes HUB_TOKEN into .env
@@ -141,7 +141,7 @@ The hub depends on `@anthropic-ai/claude-agent-sdk` (Anthropic's own license ter
 
 ## بالعربي
 
-**Command Center** مدير واحد لكل sessions بتاعة Claude Code على الماك. بتكلمه شات أو صوت من تطبيق الموبايل أو الماك أو من واتساب؛ بيقرا sessions كل المشاريع، وبيرد من الحقايق (الـ transcripts وgit وGitHub)، وبيبعت أوامرك للـ session الصح أو يبدأ واحدة جديدة. لما session تخلص أو تحتاجك، بيبلّغك لوحده.
+**Claude Remote One** مدير واحد لكل sessions بتاعة Claude Code على الماك. بتكلمه شات أو صوت من تطبيق الموبايل أو الماك أو من واتساب؛ بيقرا sessions كل المشاريع، وبيرد من الحقايق (الـ transcripts وgit وGitHub)، وبيبعت أوامرك للـ session الصح أو يبدأ واحدة جديدة. لما session تخلص أو تحتاجك، بيبلّغك لوحده.
 
 - **الـ hub** سيرفر Node/TypeScript صغير على الماك، بيشغّل «المدير»: عملية `claude -p` واحدة شغالة على طول، أدواتها MCP tools من الـ hub، وبتوصل للـ sessions الشغالة بـ `SendMessage`.
 - **التطبيق** Flutter للموبايل والماك: شات، مكالمة صوتية، لوحة المشاريع، وتسجيل دخول Claude من الموبايل.

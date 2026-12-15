@@ -1,6 +1,6 @@
-# Command Center hub
+# Claude Remote One hub
 
-The server half of Command Center: a local HTTP API on `127.0.0.1:8787` that runs the manager (a long-lived `claude -p`), its MCP tools, speech, WhatsApp and calls.
+The server half of Claude Remote One: a local HTTP API on `127.0.0.1:8787` that runs the manager (a long-lived `claude -p`), its MCP tools, speech, WhatsApp and calls.
 
 Setup, settings and the API are in the [main README](../README.md); every setting is listed in [.env.example](.env.example).
 

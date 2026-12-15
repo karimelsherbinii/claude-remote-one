@@ -1,6 +1,6 @@
 # Security
 
-Command Center runs Claude Code **with tools on your Mac, on your Claude account**. Anyone who can talk to the hub can make Claude read your projects, send instructions to your sessions and start new work in your folders. Treat access to the hub like access to your shell.
+Claude Remote One runs Claude Code **with tools on your Mac, on your Claude account**. Anyone who can talk to the hub can make Claude read your projects, send instructions to your sessions and start new work in your folders. Treat access to the hub like access to your shell.
 
 - **Keep the hub on localhost.** It listens on `127.0.0.1` by default. Do not bind it to `0.0.0.0` or open its port on your router.
 - **Reach it from outside only through Cloudflare Tunnel with Cloudflare Access** in front (a service token the app sends), plus the hub's own bearer token (`HUB_TOKEN`). Without both, do not expose it.
